@@ -1,0 +1,22 @@
+.img img{
+    text-align:center;
+    width: 600px;
+    height: 300px;
+    
+}
+ol , ul {
+    list-style-position: inside;
+}
+body{
+    background-color: rgb(0, 48, 136); 
+}
+.name{
+    color:aliceblue;
+    
+}
+.over{
+    text-align:center;
+    
+
+}
+
